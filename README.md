@@ -1,6 +1,6 @@
 # Sahil Gupta — Beginner Web Developer
 
-A responsive personal portfolio page built with HTML, CSS, and JavaScript. It introduces Sahil as a beginner learning web development and links to the projects published so far.
+A responsive personal portfolio page built with HTML, CSS, and JavaScript. It introduces Sahil as a beginner learning web development and links to five beginner projects published on GitHub Pages.
 
 ## What you'll practise
 
