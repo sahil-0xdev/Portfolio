@@ -1,32 +1,21 @@
-# Alex Morgan — Personal Profile Page
+# Sahil Gupta — Beginner Web Developer
 
-A polished, responsive portfolio landing page built with plain HTML, CSS, and JavaScript. It uses an abstract CSS portrait, two sample project cards, and a simple contact section.
+A responsive personal portfolio page built with HTML, CSS, and JavaScript. It introduces Sahil as a beginner learning web development and links to the projects published so far.
 
 ## What you'll practise
 
 - Structuring a page with semantic HTML sections and navigation
 - Styling layouts with CSS Grid, Flexbox, variables, and media queries
 - Creating decorative artwork with CSS shapes
-- Adding a tiny JavaScript detail that updates automatically
-- Making links and buttons keyboard accessible
+- Updating page content with a small JavaScript detail
+- Making the layout work on mobile screens
 
 ## Run it
 
 Open `index.html` in a browser. There are no dependencies or build steps.
 
-## Make it your own
-
-1. Change the name, introduction, and location in `index.html`.
-2. Adjust the color variables at the top of `style.css`.
-3. Replace the sample work cards with your own projects.
-4. Update the email address in the contact link.
-
 ## Files
 
-- `index.html` — page content and structure
+- `index.html` — page content and project links
 - `style.css` — layout, colors, typography, and responsive styles
 - `script.js` — current year in the footer
-
-## Publish with GitHub Pages
-
-Create a GitHub repository, upload these files to its root, then open **Settings → Pages**. Choose **Deploy from a branch**, select `main` and `/ (root)`, and save. GitHub will show the live address in the Pages section after deployment finishes.
